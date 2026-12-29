@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.key
+agent*.json
+*.agent.json
+bot-state.json
